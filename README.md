@@ -1,3 +1,5 @@
+*I no longer find the time to actively maintain this library, nor do I work with TwinCAT 3 on a regular basis. I moved on to do PLC programming in Rust. Thus this project is archived and will see no further maintenance.*
+
 ![](docs/images/TcLog_header.svg "TcLog_header")
 
 *Logging in TwinCAT with the on-board means is limited to the output as ADS event. The TcLog library presented here enables flexible logging to the file system.*
